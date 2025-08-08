@@ -1,0 +1,762 @@
+.website-design,
+.website-design *{
+  box-sizing: border-box;
+}
+.website-design {
+  background: #ffffff;
+  height: 4867px;
+  position:lative;
+  overflow: hidden;
+  width: 1920px;
+}
+.rectangle-8 {
+  background: rgba(229, 84, 115, 0.1);
+  width: 1920px;
+  height: 850px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.group-1 {
+  position: absolute;
+  inset: 0;
+}
+.let-s-make-beautiful-flowers-a-part-of-your-life {
+  color: #272727;
+  text-align: left;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 80px;
+  font-weight: 800;
+  position: absolute;
+  left: 240px;
+  top: 197px;
+  width: 708px;
+}
+.it-is-a-long-established-fact-that-a-reader-will-be-distracted-by-the-readable-content-of-a-page-when-looking-at-its-layout-the-point-of-using-lorem-ipsum-is-that-it-has-a-more-or-less-normal-distribution-of-letters {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: left;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: 240px;
+  top: 517px;
+  width: 634px;
+}
+.frame-1 {
+  background: #e55473;
+  border-radius: 8px;
+  padding: 20px 43px 20px 43px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 240px;
+  top: 639px;
+}
+.shop-now {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: relative;
+}
+.group-14 {
+  position: absolute;
+  inset: 0;
+}
+.our-featured-flowers {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1028px;
+}
+.it-is-a-long-established-fact-that-a-reader-will-be-distracted-by-the-readable-content-of-a-page-when-looking-at-its-layout {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1100px;
+  width: 594px;
+}
+.group-55 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-6 {
+  background: rgba(229, 84, 115, 0.05);
+  border-radius: 8px;
+  width: 1922px;
+  height: 620px;
+  position: absolute;
+  left: -2px;
+  top: 2389px;
+}
+.group-54 {
+  width: 594px;
+  height: 228px;
+  position: static;
+}
+.hot-deal-sale-up-to-25-off {
+  text-align: left;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: absolute;
+  left: calc(50% - 539px);
+  top: 2619px;
+}
+.hot-deal-sale-up-to-25-off-span {
+  color: #272727;
+}
+.hot-deal-sale-up-to-25-off-span2 {
+  color: #e55473;
+}
+.it-is-a-long-established-fact-that-a-reader-will-be-distracted-by-the-readable-content-of-a-page-when-looking-at-its-layout2 {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 567px);
+  top: 2691px;
+  width: 594px;
+}
+.frame-12 {
+  background: #e55473;
+  border-radius: 8px;
+  padding: 20px 43px 20px 43px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 601px;
+  top: 2783px;
+}
+.sign-up {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: relative;
+}
+.pngwing-8 {
+  width: 318px;
+  height: 420px;
+  position: absolute;
+  left: 1173px;
+  top: 2489px;
+  object-fit: cover;
+}
+.group-64 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-62 {
+  background: rgba(39, 39, 39, 0.05);
+  border-radius: 8px;
+  width: 1440px;
+  height: 320px;
+  position: absolute;
+  left: 252px;
+  top: 1946px;
+}
+.group-63 {
+  width: 1090px;
+  height: 147px;
+  position: static;
+}
+.group-62 {
+  width: 372px;
+  height: 147px;
+  position: static;
+}
+.group-57 {
+  width: 88px;
+  height: 88px;
+  position: static;
+}
+.delivery-man-1 {
+  width: 88px;
+  height: 88px;
+  position: absolute;
+  left: 569px;
+  top: 2032px;
+  overflow: hidden;
+}
+.filled-stroke-cut-ex {
+  height: auto;
+  position: absolute;
+  left: 5.5px;
+  top: 2.75px;
+  overflow: visible;
+}
+.same-day-delivery-click-collect {
+  color: rgba(39, 39, 39, 0.8);
+  text-align: center;
+  font-family: "Lato-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 600;
+  position: absolute;
+  left: 427px;
+  top: 2144px;
+}
+.group-61 {
+  width: 316px;
+  height: 147px;
+  position: static;
+}
+.group-58 {
+  width: 88px;
+  height: 88px;
+  position: static;
+}
+.flower-1 {
+  width: 88px;
+  height: 88px;
+  position: absolute;
+  left: 1013px;
+  top: 2032px;
+  overflow: hidden;
+}
+.group {
+  height: auto;
+  position: absolute;
+  left: 0.01px;
+  top: 0px;
+  overflow: visible;
+}
+.fresh-flowers-local-growers {
+  color: rgba(39, 39, 39, 0.8);
+  text-align: center;
+  font-family: "Lato-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 600;
+  position: absolute;
+  left: 899px;
+  top: 2144px;
+}
+.group-60 {
+  width: 202px;
+  height: 147px;
+  position: static;
+}
+.group-59 {
+  width: 88px;
+  height: 88px;
+  position: static;
+}
+.customer-service-1 {
+  width: 88px;
+  height: 88px;
+  position: absolute;
+  left: 1372px;
+  top: 2032px;
+  overflow: hidden;
+}
+.vector {
+  width: 38.71%;
+  height: 30.65%;
+  position: absolute;
+  right: 30.76%;
+  left: 30.53%;
+  bottom: 51.61%;
+  top: 17.74%;
+  overflow: visible;
+}
+.vector2 {
+  width: 20.97%;
+  height: 30.65%;
+  position: absolute;
+  right: 30.76%;
+  left: 48.27%;
+  bottom: 51.61%;
+  top: 17.74%;
+  overflow: visible;
+}
+.vector3 {
+  width: 56.45%;
+  height: 17.74%;
+  position: absolute;
+  right: 21.08%;
+  left: 22.47%;
+  bottom: 14.52%;
+  top: 67.74%;
+  overflow: visible;
+}
+.group2 {
+  width: 38.71%;
+  height: 38.71%;
+  position: absolute;
+  right: 30.76%;
+  left: 30.53%;
+  bottom: 25.81%;
+  top: 35.48%;
+  overflow: visible;
+}
+.vector4 {
+  width: 16.13%;
+  height: 24.48%;
+  position: absolute;
+  right: 35.6%;
+  left: 48.27%;
+  bottom: 33.87%;
+  top: 41.65%;
+  overflow: visible;
+}
+.vector5 {
+  width: 29.03%;
+  height: 27.42%;
+  position: absolute;
+  right: 1.73%;
+  left: 69.24%;
+  bottom: 70.97%;
+  top: 1.61%;
+  overflow: visible;
+}
+.vector6 {
+  width: 22.58%;
+  height: 17.74%;
+  position: absolute;
+  right: 21.08%;
+  left: 56.34%;
+  bottom: 14.52%;
+  top: 67.74%;
+  overflow: visible;
+}
+.vector7 {
+  width: 44.93%;
+  height: 44.38%;
+  position: absolute;
+  right: 53.34%;
+  left: 1.73%;
+  bottom: 1.61%;
+  top: 54.01%;
+  overflow: visible;
+}
+.vector8 {
+  width: 81.04%;
+  height: 83.87%;
+  position: absolute;
+  right: 18.85%;
+  left: 0.12%;
+  bottom: 0%;
+  top: 16.13%;
+  overflow: visible;
+}
+.vector9 {
+  width: 32.26%;
+  height: 32.31%;
+  position: absolute;
+  right: 0.12%;
+  left: 67.63%;
+  bottom: 67.69%;
+  top: 0%;
+  overflow: visible;
+}
+.vector10 {
+  width: 19.35%;
+  height: 3.23%;
+  position: absolute;
+  right: 6.57%;
+  left: 74.08%;
+  bottom: 90.32%;
+  top: 6.45%;
+  overflow: visible;
+}
+.vector11 {
+  width: 12.9%;
+  height: 3.23%;
+  position: absolute;
+  right: 13.02%;
+  left: 74.08%;
+  bottom: 83.87%;
+  top: 12.9%;
+  overflow: visible;
+}
+.vector12 {
+  width: 3.23%;
+  height: 3.23%;
+  position: absolute;
+  right: 6.57%;
+  left: 90.21%;
+  bottom: 83.87%;
+  top: 12.9%;
+  overflow: visible;
+}
+.vector13 {
+  width: 63.15%;
+  height: 40.92%;
+  position: absolute;
+  right: 36.73%;
+  left: 0.12%;
+  bottom: 54.24%;
+  top: 4.84%;
+  overflow: visible;
+}
+.vector14 {
+  width: 16.63%;
+  height: 48.39%;
+  position: absolute;
+  right: 0.9%;
+  left: 82.47%;
+  bottom: 21.56%;
+  top: 30.04%;
+  overflow: visible;
+}
+._24-7-free-support {
+  color: rgba(39, 39, 39, 0.8);
+  text-align: center;
+  font-family: "Lato-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 600;
+  position: absolute;
+  left: 1315px;
+  top: 2144px;
+}
+.group-70 {
+  position: absolute;
+  inset: 0;
+}
+.group-67 {
+  width: 464px;
+  height: 605px;
+  position: static;
+}
+.rectangle-3 {
+  background: rgba(5, 151, 160, 0.15);
+  border-radius: 300px 300px 0px 0px;
+  width: 464px;
+  height: 538px;
+  position: absolute;
+  left: 728px;
+  top: 1208px;
+}
+.pink-flower-tree {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 700;
+  text-decoration: underline;
+  position: absolute;
+  left: 869px;
+  top: 1778px;
+}
+.pngwing-5 {
+  width: 370px;
+  height: 370px;
+  position: absolute;
+  left: 775px;
+  top: 1325px;
+  object-fit: cover;
+}
+.group-68 {
+  width: 464px;
+  height: 605px;
+  position: static;
+}
+.pink-flower-tree2 {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 700;
+  text-decoration: underline;
+  position: absolute;
+  left: 381px;
+  top: 1778px;
+}
+.rectangle-32 {
+  background: rgba(167, 33, 98, 0.15);
+  border-radius: 300px 300px 0px 0px;
+  width: 464px;
+  height: 538px;
+  position: absolute;
+  left: 240px;
+  top: 1208px;
+}
+.pngwing-6 {
+  width: 310px;
+  height: 428px;
+  position: absolute;
+  left: 316px;
+  top: 1318px;
+  object-fit: cover;
+}
+.group-69 {
+  width: 464px;
+  height: 605px;
+  position: static;
+}
+.pink-flower-tree3 {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 24px;
+  line-height: 35px;
+  font-weight: 700;
+  text-decoration: underline;
+  position: absolute;
+  left: 1358px;
+  top: 1778px;
+}
+.rectangle-33 {
+  background: rgba(71, 125, 17, 0.15);
+  border-radius: 300px 300px 0px 0px;
+  width: 464px;
+  height: 538px;
+  position: absolute;
+  left: 1216px;
+  top: 1208px;
+}
+.pngwing-7 {
+  width: 314px;
+  height: 471px;
+  position: absolute;
+  left: 1291px;
+  top: 1275px;
+  object-fit: cover;
+}
+.group-71 {
+  position: absolute;
+  inset: 0;
+}
+.instagram {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3137px;
+}
+.it-is-a-long-established-fact-that-a-reader-will-be-distracted-by-the-readable-content-of-a-page-when-looking-at-its-layout3 {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3209px;
+  width: 594px;
+}
+.rectangle-34 {
+  width: 342px;
+  height: 396px;
+  position: absolute;
+  left: 240px;
+  top: 3317px;
+  object-fit: cover;
+}
+.rectangle-4 {
+  width: 342px;
+  height: 396px;
+  position: absolute;
+  left: 606px;
+  top: 3317px;
+  object-fit: cover;
+}
+.rectangle-5 {
+  width: 342px;
+  height: 396px;
+  position: absolute;
+  left: 972px;
+  top: 3317px;
+  object-fit: cover;
+}
+.rectangle-63 {
+  width: 342px;
+  height: 396px;
+  position: absolute;
+  left: 1338px;
+  top: 3317px;
+  object-fit: cover;
+}
+.pngwing-10 {
+  width: 635px;
+  height: 800px;
+  position: absolute;
+  left: 1045px;
+  top: 50px;
+  object-fit: cover;
+}
+.group-78 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-9 {
+  border-radius: 8px;
+  width: 1440px;
+  height: 449px;
+  position: absolute;
+  left: 240px;
+  top: 3841px;
+  object-fit: cover;
+}
+.group-77 {
+  width: 866px;
+  height: 206px;
+  position: static;
+}
+.group-73 {
+  width: 373px;
+  height: 94px;
+  position: static;
+}
+.get-the-latest-deals {
+  color: #272727;
+  text-align: center;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3963px;
+}
+._30-coupon-for-first-shopping {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 4027px;
+}
+.group-76 {
+  width: 866px;
+  height: 64px;
+  position: static;
+}
+.group-75 {
+  width: 700px;
+  height: 64px;
+  position: static;
+}
+.rectangle-10 {
+  background: #ffffff;
+  border-radius: 8px;
+  width: 700px;
+  height: 64px;
+  position: absolute;
+  left: calc(50% - 433px);
+  top: 4105px;
+}
+.enter-your-email-here {
+  color: rgba(39, 39, 39, 0.6);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 411px);
+  top: 4128px;
+}
+.group-74 {
+  width: 150px;
+  height: 64px;
+  position: static;
+}
+.rectangle-11 {
+  background: #e55473;
+  border-radius: 8px;
+  width: 150px;
+  height: 64px;
+  position: absolute;
+  left: calc(50% - -283px);
+  top: 4105px;
+}
+.subscribe {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Lato-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 1274px;
+  top: 4123.29px;
+  width: 88px;
+  height: 27.43px;
+}
+.group-56 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-7 {
+  background: #111010;
+  width: 1922px;
+  height: 449px;
+  position: absolute;
+  left: -2px;
+  top: 4418px;
+}
+.flower-shop {
+  text-align: left;
+  font-family: "Lato-ExtraBold", sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  position: absolute;
+  left: 829px;
+  top: 4546px;
+}
+.flower-shop-span {
+  color: #e55473;
+}
+.flower-shop-span2 {
+  color: #ffffff;
+}
+.it-is-a-long-established-fact-that-a-reader-will-be-distracted-by-the-readable-content-of-a-page-when-looking-at-its-layout4 {
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 314px);
+  top: 4628px;
+  width: 625px;
+}
+._2020-2023-flower-shop-com-all-rights-reserved {
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  font-family: "Lato-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  left: 782px;
+  top: 4720px;
+}
